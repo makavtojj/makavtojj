@@ -32,15 +32,15 @@
     "title": "About me",
     "items": [
       {
-        "icon": "commit",
+        "icon": "deployed_code",
         "label": "Reverse Engineer"
       },
       {
-        "icon": "monitoring",
+        "icon": "terminal",
         "label": "Java & C++ Developer"
       },
       {
-        "icon": "star",
+        "icon": "dark_mode",
         "label": "Low-level & Custom Tools"
       }
     ]
