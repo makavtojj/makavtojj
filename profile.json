@@ -23,7 +23,7 @@
   "hero": {
     "greeting": "Hey, I’m",
     "name": "lord",
-    "subtitle": "C++ & systems developer. Building SDKs, low-level tools, and custom software.",
+    "subtitle": "Reverse engineer & Java / C++ developer. Building low-level tools, SDKs, and custom software.",
     "typing": true,
     "avatarShape": "squircle",
     "chips": []
@@ -32,16 +32,16 @@
     "title": "About me",
     "items": [
       {
+        "icon": "folder_zip",
+        "label": "Reverse Engineer"
+      },
+      {
         "icon": "code",
-        "label": "Systems & C++ Developer"
+        "label": "Java & C++ Developer"
       },
       {
-        "icon": "shield",
-        "label": "SDKs & Verification Tools"
-      },
-      {
-        "icon": "devices",
-        "label": "macOS · iOS · Linux"
+        "icon": "terminal",
+        "label": "Low-level & Custom Tools"
       }
     ]
   },
