@@ -26,16 +26,7 @@
     "subtitle": "C++ & systems developer. Building SDKs, low-level tools, and custom software.",
     "typing": true,
     "avatarShape": "squircle",
-    "chips": [
-      {
-        "icon": "terminal",
-        "label": "C · C++ · C# · Java · Swift · Python"
-      },
-      {
-        "icon": "memory",
-        "label": "Low-level & SDKs"
-      }
-    ]
+    "chips": []
   },
   "about": {
     "title": "About me",
