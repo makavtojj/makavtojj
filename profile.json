@@ -32,15 +32,15 @@
     "title": "About me",
     "items": [
       {
-        "icon": "deployed_code",
+        "icon": "commit",
         "label": "Reverse Engineer"
       },
       {
-        "icon": "terminal",
+        "icon": "monitoring",
         "label": "Java & C++ Developer"
       },
       {
-        "icon": "dark_mode",
+        "icon": "star",
         "label": "Low-level & Custom Tools"
       }
     ]
@@ -60,7 +60,7 @@
             "label": "C++"
           },
           {
-            "icon": "brand:dotnet",
+            "icon": "brand:csharp",
             "label": "C#"
           },
           {
@@ -139,7 +139,7 @@
   "buttons": {
     "items": [
       {
-        "icon": "book_2",
+        "icon": "arrow_outward",
         "label": "All repositories",
         "url": "https://github.com/makavtojj?tab=repositories",
         "style": "filled"
