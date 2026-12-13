@@ -138,8 +138,8 @@
     ],
     "variant": "chip",
     "fill": "tonal",
-    "card": true,
-    "shape": "soft"
+    "card": false,
+    "shape": "pill"
   },
   "buttons": {
     "items": [
