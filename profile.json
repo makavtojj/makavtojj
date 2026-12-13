@@ -100,6 +100,14 @@
           {
             "icon": "brand:figma",
             "label": "Figma"
+          },
+          {
+            "icon": "brand:visualstudiocode",
+            "label": "VS Code"
+          },
+          {
+            "icon": "brand:intellijidea",
+            "label": "IntelliJ IDEA"
           }
         ]
       }
