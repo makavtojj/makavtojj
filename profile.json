@@ -98,10 +98,6 @@
             "label": "GitHub Actions"
           },
           {
-            "icon": "brand:figma",
-            "label": "Figma"
-          },
-          {
             "icon": "brand:visualstudiocode",
             "label": "VS Code"
           },
